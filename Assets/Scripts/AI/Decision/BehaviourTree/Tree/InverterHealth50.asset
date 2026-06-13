@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0898f19d8fcfbc48b4cfada6305e4e5, type: 3}
+  m_Name: InverterHealth50
+  m_EditorClassIdentifier: 
+  task: {fileID: 11400000, guid: 011c0e3bae0c4d04f8a7a1006f2fe705, type: 2}
